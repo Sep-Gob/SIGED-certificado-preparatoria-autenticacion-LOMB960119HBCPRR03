@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-LOMB960119HBCPRR03
+LOMB960119HBCPRR03
